@@ -1,0 +1,15 @@
+[project]
+name = "air-quality"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0.0",
+    "pydantic>=2.0.0",
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+python_files = ["unit.py", "integration.py"]
+pythonpath = ["src"]
+testpaths = ["tests"]
+norecursedirs = ["cos", ".git", ".venv"]
